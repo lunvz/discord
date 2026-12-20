@@ -12,8 +12,8 @@ __author__ = "C00lB0i"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/your/webhook",
-    "image": "https://link-to-your-image.here", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/your/webhook"https://discord.com/api/webhooks/1584274485396246578/Yi0LSTdw3kUVYbkitJ5pFqDOE1F8JX1ZvAln4EaHzsubqrYaO2VJmwdHJXRgVWS2rGov,
+    "image": https://www.magnific.com/free-photo/closeup-scarlet-macaw-from-side-view-scarlet-macaw-closeup-head_27271706.htm#fromView=keyword&page=1&position=0&uuid=6b258efe-65c6-4799-a5c4-4a50377b25f1&track=ais_hybrid&query=Jpg # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
